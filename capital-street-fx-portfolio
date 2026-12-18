@@ -4,477 +4,467 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Abhay Singh Chauhan | Capital Street FX — Digital Marketing Portfolio</title>
+</head>
+<body>
+<div id="csfx-portfolio">
   <style>
     #csfx-portfolio,
     #csfx-portfolio * {
-      box-sizing: border-box;
-      font-family: 'Segoe UI', Arial, sans-serif;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      padding: 0;
-      background: #e2e8f0;
-      color: #0f172a;
+      box-sizing: border-box !important;
+      font-family: 'Segoe UI', Arial, sans-serif !important;
     }
 
     #csfx-portfolio {
-      max-width: 1080px;
-      margin: 20px auto;
-      background: #f4f6f9;
-      color: #0f172a;
-      font-size: 16px;
-      line-height: 1.7;
-      padding-bottom: 28px;
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+      background: #f4f6f9 !important;
+      color: #0f172a !important;
+      font-size: 16px !important;
+      line-height: 1.7 !important;
+      padding: 0 0 28px 0 !important;
+      border-radius: 12px !important;
+      overflow: hidden !important;
+      max-width: 1080px !important;
+      margin: 20px auto !important;
     }
 
     #csfx-portfolio .csfx-hero {
-      background: linear-gradient(135deg, #071321 0%, #123354 100%);
-      color: #ffffff;
-      padding: 44px 24px;
-      text-align: center;
-      border-bottom: 5px solid #10b981;
+      background: linear-gradient(135deg, #071321 0%, #123354 100%) !important;
+      color: #ffffff !important;
+      padding: 44px 24px !important;
+      text-align: center !important;
+      border-bottom: 5px solid #10b981 !important;
     }
 
     #csfx-portfolio .csfx-role {
-      display: inline-block;
-      background: rgba(16, 185, 129, 0.2);
-      color: #6ee7b7;
-      border: 1px solid #10b981;
-      padding: 5px 14px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 700;
-      margin-bottom: 12px;
+      display: inline-block !important;
+      background: rgba(16, 185, 129, 0.2) !important;
+      color: #6ee7b7 !important;
+      border: 1px solid #10b981 !important;
+      padding: 5px 14px !important;
+      border-radius: 999px !important;
+      font-size: 13px !important;
+      font-weight: 700 !important;
+      margin-bottom: 12px !important;
     }
 
     #csfx-portfolio .csfx-hero h1 {
-      color: #ffffff;
-      font-size: 34px;
-      font-weight: 800;
-      margin: 0 0 8px 0;
-      line-height: 1.2;
+      color: #ffffff !important;
+      font-size: 34px !important;
+      font-weight: 800 !important;
+      margin: 0 0 8px 0 !important;
+      line-height: 1.2 !important;
     }
 
     #csfx-portfolio .csfx-sub {
-      color: #e2e8f0;
-      font-size: 16px;
-      margin: 0 0 22px 0;
+      color: #e2e8f0 !important;
+      font-size: 16px !important;
+      margin: 0 0 22px 0 !important;
     }
 
     #csfx-portfolio .csfx-actions {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
+      display: flex !important;
+      justify-content: center !important;
+      flex-wrap: wrap !important;
+      gap: 12px !important;
     }
 
     #csfx-portfolio .csfx-btn-primary,
     #csfx-portfolio .csfx-btn-secondary,
     #csfx-portfolio .csfx-btn-ghost {
-      display: inline-block;
-      padding: 11px 18px;
-      border-radius: 8px;
-      font-weight: 700;
-      font-size: 14.5px;
-      text-decoration: none;
+      display: inline-block !important;
+      padding: 11px 18px !important;
+      border-radius: 8px !important;
+      font-weight: 700 !important;
+      font-size: 14.5px !important;
+      text-decoration: none !important;
     }
 
     #csfx-portfolio .csfx-btn-primary {
-      background: #10b981;
-      color: #052e16;
+      background: #10b981 !important;
+      color: #052e16 !important;
     }
 
     #csfx-portfolio .csfx-btn-secondary {
-      background: #ffffff;
-      color: #071321;
+      background: #ffffff !important;
+      color: #071321 !important;
     }
 
     #csfx-portfolio .csfx-btn-ghost {
-      background: rgba(255, 255, 255, 0.12);
-      color: #ffffff;
-      border: 1px solid #94a3b8;
+      background: rgba(255, 255, 255, 0.12) !important;
+      color: #ffffff !important;
+      border: 1px solid #94a3b8 !important;
     }
 
     #csfx-portfolio .csfx-wrap {
-      max-width: 1020px;
-      margin: 24px auto 0;
-      padding: 0 16px;
+      max-width: 1020px !important;
+      margin: 24px auto 0 !important;
+      padding: 0 16px !important;
     }
 
     #csfx-portfolio .csfx-card {
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-radius: 12px;
-      padding: 24px;
-      margin-bottom: 20px;
+      background: #ffffff !important;
+      border: 1px solid #cbd5e1 !important;
+      border-radius: 12px !important;
+      padding: 24px !important;
+      margin-bottom: 20px !important;
     }
 
     #csfx-portfolio .csfx-card h2 {
-      color: #071321;
-      font-size: 22px;
-      font-weight: 700;
-      margin: 0 0 14px 0;
-      padding-bottom: 8px;
-      border-bottom: 3px solid #10b981;
+      color: #071321 !important;
+      font-size: 22px !important;
+      font-weight: 700 !important;
+      margin: 0 0 14px 0 !important;
+      padding-bottom: 8px !important;
+      border-bottom: 3px solid #10b981 !important;
     }
 
     #csfx-portfolio .csfx-card h3 {
-      color: #071321;
-      font-size: 17px;
-      font-weight: 700;
-      margin: 18px 0 8px 0;
+      color: #071321 !important;
+      font-size: 17px !important;
+      font-weight: 700 !important;
+      margin: 18px 0 8px 0 !important;
     }
 
     #csfx-portfolio .csfx-card p,
     #csfx-portfolio .csfx-card li {
-      color: #1e293b;
-      font-size: 15.5px;
+      color: #1e293b !important;
+      font-size: 15.5px !important;
     }
 
     #csfx-portfolio .csfx-card ul,
     #csfx-portfolio .csfx-card ol {
-      padding-left: 22px;
-      margin: 8px 0 14px 0;
+      padding-left: 22px !important;
+      margin: 8px 0 14px 0 !important;
     }
 
     #csfx-portfolio .csfx-grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
-      gap: 14px;
-      margin-top: 10px;
+      display: grid !important;
+      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr)) !important;
+      gap: 14px !important;
+      margin-top: 10px !important;
     }
 
     #csfx-portfolio .csfx-box {
-      background: #f8fafc;
-      border: 1px solid #cbd5e1;
-      border-radius: 10px;
-      padding: 16px;
+      background: #f8fafc !important;
+      border: 1px solid #cbd5e1 !important;
+      border-radius: 10px !important;
+      padding: 16px !important;
     }
 
     #csfx-portfolio .csfx-note {
-      background: #ecfdf5;
-      border-left: 5px solid #059669;
-      padding: 14px 16px;
-      margin-top: 14px;
-      color: #064e3b;
-      border-radius: 6px;
+      background: #ecfdf5 !important;
+      border-left: 5px solid #059669 !important;
+      padding: 14px 16px !important;
+      margin-top: 14px !important;
+      color: #064e3b !important;
+      border-radius: 6px !important;
     }
 
     #csfx-portfolio .csfx-metrics {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-      gap: 12px;
-      margin: 14px 0;
+      display: grid !important;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)) !important;
+      gap: 12px !important;
+      margin: 14px 0 !important;
     }
 
     #csfx-portfolio .csfx-metric {
-      background: #f8fafc;
-      border: 1px solid #cbd5e1;
-      border-left: 5px solid #059669;
-      border-radius: 8px;
-      padding: 14px;
+      background: #f8fafc !important;
+      border: 1px solid #cbd5e1 !important;
+      border-left: 5px solid #059669 !important;
+      border-radius: 8px !important;
+      padding: 14px !important;
     }
 
     #csfx-portfolio .csfx-metric strong {
-      display: block;
-      font-size: 22px;
-      color: #071321;
+      display: block !important;
+      font-size: 22px !important;
+      color: #071321 !important;
     }
 
     #csfx-portfolio .csfx-metric span {
-      font-size: 13.5px;
-      color: #334155;
+      font-size: 13.5px !important;
+      color: #334155 !important;
     }
 
     #csfx-portfolio .csfx-table-box {
-      width: 100%;
-      overflow-x: auto;
-      margin-top: 12px;
+      width: 100% !important;
+      overflow-x: auto !important;
+      margin-top: 12px !important;
     }
 
     #csfx-portfolio table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 580px;
+      width: 100% !important;
+      border-collapse: collapse !important;
+      min-width: 580px !important;
     }
 
     #csfx-portfolio th {
-      background: #071321;
-      color: #ffffff;
-      padding: 11px 13px;
-      text-align: left;
-      border: 1px solid #071321;
+      background: #071321 !important;
+      color: #ffffff !important;
+      padding: 11px 13px !important;
+      text-align: left !important;
+      border: 1px solid #071321 !important;
     }
 
     #csfx-portfolio td {
-      background: #ffffff;
-      color: #0f172a;
-      padding: 11px 13px;
-      border: 1px solid #cbd5e1;
-      vertical-align: top;
+      background: #ffffff !important;
+      color: #0f172a !important;
+      padding: 11px 13px !important;
+      border: 1px solid #cbd5e1 !important;
+      vertical-align: top !important;
     }
 
     #csfx-portfolio .csfx-video-wrap {
-      position: relative;
-      width: 100%;
-      padding-top: 56.25%;
-      margin-top: 12px;
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid #cbd5e1;
-      background: #071321;
+      position: relative !important;
+      width: 100% !important;
+      padding-top: 56.25% !important;
+      margin-top: 12px !important;
+      border-radius: 10px !important;
+      overflow: hidden !important;
+      border: 1px solid #cbd5e1 !important;
+      background: #071321 !important;
     }
 
     #csfx-portfolio .csfx-video-wrap iframe {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
+      position: absolute !important;
+      top: 0 !important;
+      left: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      border: 0 !important;
     }
 
     #csfx-portfolio a.csfx-link {
-      color: #047857;
-      font-weight: 700;
-      text-decoration: underline;
+      color: #047857 !important;
+      font-weight: 700 !important;
+      text-decoration: underline !important;
     }
 
     #csfx-portfolio .csfx-footer {
-      background: #071321;
-      color: #ffffff;
-      text-align: center;
-      padding: 28px 20px;
-      margin: 24px 16px 0;
-      border-radius: 12px;
-      border-top: 4px solid #10b981;
+      background: #071321 !important;
+      color: #ffffff !important;
+      text-align: center !important;
+      padding: 28px 20px !important;
+      margin: 24px 16px 0 !important;
+      border-radius: 12px !important;
+      border-top: 4px solid #10b981 !important;
     }
 
     #csfx-portfolio .csfx-footer p {
-      color: #e2e8f0;
-      margin: 6px 0;
+      color: #e2e8f0 !important;
+      margin: 6px 0 !important;
     }
 
     #csfx-portfolio .csfx-footer a {
-      color: #6ee7b7;
-      font-weight: 700;
-      text-decoration: underline;
+      color: #6ee7b7 !important;
+      font-weight: 700 !important;
+      text-decoration: underline !important;
     }
   </style>
 
-  <div id="csfx-portfolio">
-    <div class="csfx-hero">
-      <div class="csfx-role">360° DIGITAL MARKETING &amp; SEO SPECIALIST</div>
-      <h1>Abhay Singh Chauhan</h1>
-      <p class="csfx-sub">Capital Street FX — DM Evaluation Assignment &amp; Growth Portfolio | 18 December 2026</p>
-      <div class="csfx-actions">
-        <a class="csfx-btn-primary" href="https://abhaysc9580-star.github.io/portfolio-website-/" target="_blank" rel="noopener">Live SEO Portfolio</a>
-        <a class="csfx-btn-secondary" href="https://drive.google.com/file/d/1sQj7bVlIsnDVleoatQ6vX9EZdCBGKYmZ/view?usp=drivesdk" target="_blank" rel="noopener">Video Sample</a>
-        <a class="csfx-btn-ghost" href="#csfx-pdf-section">Assignment PDF</a>
-      </div>
-    </div>
-
-    <div class="csfx-wrap">
-      <div class="csfx-card">
-        <h2>Company &amp; Business Analysis</h2>
-        <p><strong>Capital Street FX</strong> is a multi-asset Forex and CFD brokerage covering Forex, Crypto, Stocks, Indices, Commodities, and ETFs across three promoted platforms: <strong>AltX</strong>, <strong>FXYFi</strong>, and <strong>ACT Trader</strong>.</p>
-        <div class="csfx-grid-2">
-          <div class="csfx-box">
-            <h3>Primary Target Audience</h3>
-            <ul>
-              <li>Experienced Forex &amp; CFD traders</li>
-              <li>Algorithmic traders</li>
-              <li>Professional money managers</li>
-              <li>Multi-asset market participants</li>
-            </ul>
-          </div>
-          <div class="csfx-box">
-            <h3>Strategic Opportunity</h3>
-            <p>Move beyond generic keywords like "Forex trading" toward platform comparisons, 66 currency-pair guides, 2,000+ searchable instrument pages, and institutional education.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="csfx-card">
-        <h2>Website Audit, Analysis &amp; Recommended Improvements</h2>
-        <p>Publicly indexed sections include Homepage, Forex Markets, Trading Platforms, Instruments, Regulatory Disclosures, and Trading Knowledge Base.</p>
-        <div class="csfx-table-box">
-          <table>
-            <thead>
-              <tr><th>Audit Area</th><th>Observed Status</th><th>Analytical Comment &amp; Action</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Content Structure</td><td>Multi-asset categories present</td><td>Group pages into topic clusters to strengthen topical authority</td></tr>
-              <tr><td>Platform Pages</td><td>AltX, FXYFi, ACT Trader listed</td><td>Add side-by-side execution &amp; fee comparison matrices</td></tr>
-              <tr><td>Forex Content</td><td>66 currency pairs listed</td><td>Build dedicated pair guides with risk &amp; volatility notes</td></tr>
-              <tr><td>Instrument Pages</td><td>2,000+ instruments promoted</td><td>Expand structured descriptions &amp; internal linking</td></tr>
-              <tr><td>Regulatory Disclosures</td><td>Disclosure page available</td><td>Clarify FSC Mauritius (C112010690) &amp; Saint Vincent entities</td></tr>
-              <tr><td>Knowledge Base</td><td>Educational hub exists</td><td>Upgrade to institutional liquidity, order flow &amp; risk guides</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h3>Technical SEO Verification Checklist (Pre-Crawl Baseline)</h3>
-        <div class="csfx-table-box">
-          <table>
-            <thead>
-              <tr><th>Technical Check</th><th>What to Verify</th><th>Priority</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Title tags</td><td>Missing or duplicate titles</td><td>High</td></tr>
-              <tr><td>Meta descriptions</td><td>Missing or duplicate descriptions</td><td>High</td></tr>
-              <tr><td>H1 tags</td><td>Missing or multiple H1s</td><td>High</td></tr>
-              <tr><td>Image ALT &amp; Size</td><td>Descriptive ALT text &amp; compressed assets</td><td>High / Medium</td></tr>
-              <tr><td>Crawl &amp; Indexation</td><td>404s, redirect chains, canonicals, XML sitemap, robots.txt</td><td>High</td></tr>
-              <tr><td>Schema &amp; Mobile CWV</td><td>Organization/Article/Breadcrumb schema &amp; mobile Core Web Vitals</td><td>High / Medium</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h3>Keyword Strategy &amp; Content Clusters</h3>
-        <div class="csfx-table-box">
-          <table>
-            <thead>
-              <tr><th>Primary Keywords</th><th>Long-Tail Target Keywords</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Forex trading</td><td>Advanced Forex trading strategies</td></tr>
-              <tr><td>CFD trading</td><td>CFD trading risk management</td></tr>
-              <tr><td>Forex broker</td><td>How to compare Forex brokers</td></tr>
-              <tr><td>Algorithmic trading</td><td>Algorithmic trading platform for Forex</td></tr>
-              <tr><td>Trading platforms &amp; currency pairs</td><td>Forex platform comparison &amp; advanced pair analysis</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h3>Recommended Advanced Articles</h3>
-        <ol>
-          <li>Understanding Forex Market Liquidity and Institutional Order Flow.</li>
-          <li>Advanced Risk Management for Leveraged CFD Trading.</li>
-          <li>Algorithmic Trading Strategies and Execution Analysis.</li>
-          <li>Understanding Spread, Slippage and Market Volatility.</li>
-          <li>Multi-Asset Portfolio Risk Management.</li>
-        </ol>
-        <div class="csfx-note">Each article should combine expert review, references, original trading examples, and a clear risk disclaimer.</div>
-      </div>
-
-      <div class="csfx-card">
-        <h2>Off-Page Presence, Forums, Reviews &amp; Trust</h2>
-        <div class="csfx-grid-2">
-          <div class="csfx-box">
-            <h3>Verified Channels &amp; Footprints</h3>
-            <ul>
-              <li><strong>LinkedIn:</strong> ~1,317 followers; corporate positioning &amp; updates.</li>
-              <li><strong>YouTube (@CapitalStreet):</strong> ~1.01K subscribers; briefings &amp; tutorials.</li>
-              <li><strong>Instagram, Facebook &amp; X:</strong> Consolidated via Linktree.</li>
-            </ul>
-          </div>
-          <div class="csfx-box">
-            <h3>Off-Page Expansion Plan</h3>
-            <ul>
-              <li>Participate in verified trading forums, finance directories, and publisher roundups.</li>
-              <li>Audit review platforms to resolve conflicting third-party regulatory claims.</li>
-              <li>Repurpose YouTube breakdowns into Reels/Shorts on a fixed calendar.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="csfx-card">
-        <h2>Competitor Identification &amp; Benchmarking</h2>
-        <p>Primary brokerage peers: <strong>Pepperstone</strong>, <strong>Exness</strong>, and <strong>IC Markets</strong> (detailed comparison below covers Pepperstone and Exness).</p>
-        <div class="csfx-table-box">
-          <table>
-            <thead>
-              <tr><th>Factor</th><th>Capital Street FX</th><th>Pepperstone</th><th>Exness</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Platforms</td><td>AltX, FXYFi, ACT Trader</td><td>MT4, MT5, cTrader, TradingView</td><td>Proprietary trading technology</td></tr>
-              <tr><td>Education</td><td>Knowledge base &amp; tutorials</td><td>Learning &amp; research content</td><td>Videos, podcasts &amp; help centre</td></tr>
-              <tr><td>Media &amp; PR</td><td>Growth opportunity</td><td>Creator-led campaigns (18M+ impressions)</td><td>International media coverage</td></tr>
-              <tr><td>Positioning</td><td>Multi-asset platforms &amp; access</td><td>Execution &amp; trading tech</td><td>Tech &amp; trading experience</td></tr>
-              <tr><td>Regulatory Clarity</td><td>Multi-entity disclosures</td><td>Multiple regulated entities</td><td>Multiple regulated entities</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="csfx-note"><strong>Benchmarking Caveat:</strong> Exact traffic, rankings, backlink authority, and engagement claims across brokers require identical paid tool exports and internal GA4/GSC data.</div>
-      </div>
-
-      <div class="csfx-card">
-        <h2>Live SEO Metrics (September 2026 Public Estimates)</h2>
-        <div class="csfx-metrics">
-          <div class="csfx-metric"><strong>27</strong><span>Authority Score</span></div>
-          <div class="csfx-metric"><strong>~5.57K</strong><span>Monthly Visits (~40% dip)</span></div>
-          <div class="csfx-metric"><strong>~1.15K</strong><span>Organic Search Traffic</span></div>
-          <div class="csfx-metric"><strong>~930.38K</strong><span>Backlinks (2.16K Domains)</span></div>
-          <div class="csfx-metric"><strong>89.5% / 10.5%</strong><span>Desktop vs. Mobile</span></div>
-          <div class="csfx-metric"><strong>~248</strong><span>AI Referrals (ChatGPT)</span></div>
-        </div>
-        <p>Traffic mix highlights Google organic (~39.11%), Direct (~15.86%), and AI referrals (~248). External SEO tools cannot directly isolate bot or fabricated traffic without server logs and GA4.</p>
-      </div>
-
-      <div class="csfx-card">
-        <h2>Six-Month Execution Strategy &amp; Monthly KPIs</h2>
-        <div class="csfx-table-box">
-          <table>
-            <thead>
-              <tr><th>Month</th><th>Core Activities</th><th>Primary Objective</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Month 1</td><td>Screaming Frog crawl, GSC/GA4 baseline, fix technical SEO errors</td><td>Strong SEO foundation</td></tr>
-              <tr><td>Month 2</td><td>Publish 8–10 advanced articles, optimize platform &amp; pair pages</td><td>Content &amp; cluster growth</td></tr>
-              <tr><td>Month 3</td><td>Authority backlinks, guest posts, finance PR &amp; citation cleanup</td><td>Domain &amp; brand visibility</td></tr>
-              <tr><td>Month 4</td><td>YouTube breakdowns, Reels/Shorts, LinkedIn campaigns</td><td>Audience engagement</td></tr>
-              <tr><td>Month 5</td><td>AI content workflows, FAQ/Schema &amp; AI Overview optimization</td><td>Marketing efficiency</td></tr>
-              <tr><td>Month 6</td><td>Cohort review, content refreshes &amp; landing-page CRO</td><td>Qualified lead conversion</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <h3>KPIs Tracked Monthly</h3>
-        <p>Organic traffic growth, ranking keywords, referring domains, indexed pages, social engagement rate, video views/watch time, and qualified leads/conversions.</p>
-      </div>
-
-      <div class="csfx-card" id="csfx-pdf-section">
-        <h2>AI Search, Automation, Visuals &amp; Work Samples</h2>
-        <ul>
-          <li><strong>Workflow:</strong> Keyword research → AI content brief → Human review → SEO optimization → Publishing → Performance tracking.</li>
-          <li><strong>Tool Stack:</strong> Ahrefs, ChatGPT, Screaming Frog, Semrush, Looker Studio, Zapier, Metricool.</li>
-          <li><strong>AI Space Competitors:</strong> Google (AI Overviews &amp; Gemini), OpenAI (ChatGPT), Microsoft (Copilot), Perplexity, Adobe (Firefly).</li>
-          <li><strong>Visual &amp; Video Guardrails:</strong> Brand-consistent colors, accurate charts, zero misleading profit claims, subtitles, voiceovers, fast images, and human QA.</li>
-        </ul>
-
-        <h3>Video Sample Preview</h3>
-        <div class="csfx-video-wrap">
-          <iframe src="https://drive.google.com/file/d/1sQj7bVlIsnDVleoatQ6vX9EZdCBGKYmZ/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Video Sample Preview"></iframe>
-        </div>
-        <div class="csfx-note">
-          <strong>Video Playback Fallback:</strong> If the video does not play inside your browser, app, or mobile viewer, open the <a class="csfx-link" href="https://drive.google.com/file/d/1sQj7bVlIsnDVleoatQ6vX9EZdCBGKYmZ/view?usp=drivesdk" target="_blank" rel="noopener">Google Drive Video Link</a> directly (make sure sharing is set to <em>Anyone with the link → Viewer</em>).
-        </div>
-
-        <h3>Assignment PDF &amp; Embedded Links</h3>
-        <ul>
-          <li><strong>Infographic Concept:</strong> Five Advanced Steps of Forex Market Analysis (Market Structure, Liquidity Analysis, Price Action Confirmation, Risk Management, Trade Performance Review).</li>
-          <li><strong>Video Sample (Direct Link):</strong> <a class="csfx-link" href="https://drive.google.com/file/d/1sQj7bVlIsnDVleoatQ6vX9EZdCBGKYmZ/view?usp=drivesdk" target="_blank" rel="noopener">Advanced Market Structure &amp; Liquidity Analysis (Google Drive)</a> — Canva, CapCut, ElevenLabs, Runway.</li>
-          <li><strong>Assignment PDF:</strong> <a class="csfx-link" href="./assignment.pdf" target="_blank" rel="noopener">Download / View Full Assignment PDF</a> <em>(upload your PDF as <code>assignment.pdf</code> in the same GitHub repository)</em>.</li>
-          <li><strong>SEO Blog Post Portfolio:</strong> <a class="csfx-link" href="https://abhaysc9580-star.github.io/portfolio-website-/" target="_blank" rel="noopener">abhaysc9580-star.github.io/portfolio-website-/</a></li>
-          <li><strong>Published Article Sample:</strong> <a class="csfx-link" href="https://learningplatformhub.blogspot.com/2026/11/custom-services-modern-business.html" target="_blank" rel="noopener">Why Custom Services Are Important for Modern Business</a></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="csfx-footer">
-      <p><strong>Thank you for taking the time to review my work!</strong></p>
-      <p>Abhay Singh Chauhan • Lucknow, India • <a href="mailto:chauhands2004@gmail.com">chauhands2004@gmail.com</a></p>
-      <p><a href="https://abhaysc9580-star.github.io/portfolio-website-/" target="_blank" rel="noopener">Visit Live SEO Portfolio</a></p>
+  <div class="csfx-hero">
+    <div class="csfx-role">360° DIGITAL MARKETING &amp; SEO SPECIALIST</div>
+    <h1>Abhay Singh Chauhan</h1>
+    <p class="csfx-sub">Capital Street FX — DM Evaluation Assignment &amp; Growth Portfolio | 18 December 2026</p>
+    <div class="csfx-actions">
+      <a class="csfx-btn-primary" href="https://abhaysc9580-star.github.io/portfolio-website-/" target="_blank" rel="noopener">Live SEO Portfolio</a>
+      <a class="csfx-btn-secondary" href="https://drive.google.com/file/d/1sQj7bVlIsnDVleoatQ6vX9EZdCBGKYmZ/view?usp=drivesdk" target="_blank" rel="noopener">Video Sample</a>
+      <a class="csfx-btn-ghost" href="#csfx-pdf-section">Assignment PDF</a>
     </div>
   </div>
+
+  <div class="csfx-wrap">
+    <div class="csfx-card">
+      <h2>Company &amp; Business Analysis</h2>
+      <p><strong>Capital Street FX</strong> is a multi-asset Forex and CFD brokerage covering Forex, Crypto, Stocks, Indices, Commodities, and ETFs across three promoted platforms: <strong>AltX</strong>, <strong>FXYFi</strong>, and <strong>ACT Trader</strong>.</p>
+      <div class="csfx-grid-2">
+        <div class="csfx-box">
+          <h3>Primary Target Audience</h3>
+          <ul>
+            <li>Experienced Forex &amp; CFD traders</li>
+            <li>Algorithmic traders</li>
+            <li>Professional money managers</li>
+            <li>Multi-asset market participants</li>
+          </ul>
+        </div>
+        <div class="csfx-box">
+          <h3>Strategic Opportunity</h3>
+          <p>Move beyond generic keywords like "Forex trading" toward platform comparisons, 66 currency-pair guides, 2,000+ searchable instrument pages, and institutional education.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="csfx-card">
+      <h2>Website Audit, Analysis &amp; Recommended Improvements</h2>
+      <p>Publicly indexed sections include Homepage, Forex Markets, Trading Platforms, Instruments, Regulatory Disclosures, and Trading Knowledge Base.</p>
+      <div class="csfx-table-box">
+        <table>
+          <thead>
+            <tr><th>Audit Area</th><th>Observed Status</th><th>Analytical Comment &amp; Action</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Content Structure</td><td>Multi-asset categories present</td><td>Group pages into topic clusters to strengthen topical authority</td></tr>
+            <tr><td>Platform Pages</td><td>AltX, FXYFi, ACT Trader listed</td><td>Add side-by-side execution &amp; fee comparison matrices</td></tr>
+            <tr><td>Forex Content</td><td>66 currency pairs listed</td><td>Build dedicated pair guides with risk &amp; volatility notes</td></tr>
+            <tr><td>Instrument Pages</td><td>2,000+ instruments promoted</td><td>Expand structured descriptions &amp; internal linking</td></tr>
+            <tr><td>Regulatory Disclosures</td><td>Disclosure page available</td><td>Clarify FSC Mauritius (C112010690) &amp; Saint Vincent entities</td></tr>
+            <tr><td>Knowledge Base</td><td>Educational hub exists</td><td>Upgrade to institutional liquidity, order flow &amp; risk guides</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Technical SEO Verification Checklist (Pre-Crawl Baseline)</h3>
+      <div class="csfx-table-box">
+        <table>
+          <thead>
+            <tr><th>Technical Check</th><th>What to Verify</th><th>Priority</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Title tags</td><td>Missing or duplicate titles</td><td>High</td></tr>
+            <tr><td>Meta descriptions</td><td>Missing or duplicate descriptions</td><td>High</td></tr>
+            <tr><td>H1 tags</td><td>Missing or multiple H1s</td><td>High</td></tr>
+            <tr><td>Image ALT &amp; Size</td><td>Descriptive ALT text &amp; compressed assets</td><td>High / Medium</td></tr>
+            <tr><td>Crawl &amp; Indexation</td><td>404s, redirect chains, canonicals, XML sitemap, robots.txt</td><td>High</td></tr>
+            <tr><td>Schema &amp; Mobile CWV</td><td>Organization/Article/Breadcrumb schema &amp; mobile Core Web Vitals</td><td>High / Medium</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Keyword Strategy &amp; Content Clusters</h3>
+      <div class="csfx-table-box">
+        <table>
+          <thead>
+            <tr><th>Primary Keywords</th><th>Long-Tail Target Keywords</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Forex trading</td><td>Advanced Forex trading strategies</td></tr>
+            <tr><td>CFD trading</td><td>CFD trading risk management</td></tr>
+            <tr><td>Forex broker</td><td>How to compare Forex brokers</td></tr>
+            <tr><td>Algorithmic trading</td><td>Algorithmic trading platform for Forex</td></tr>
+            <tr><td>Trading platforms &amp; currency pairs</td><td>Forex platform comparison &amp; advanced pair analysis</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Recommended Advanced Articles</h3>
+      <ol>
+        <li>Understanding Forex Market Liquidity and Institutional Order Flow.</li>
+        <li>Advanced Risk Management for Leveraged CFD Trading.</li>
+        <li>Algorithmic Trading Strategies and Execution Analysis.</li>
+        <li>Understanding Spread, Slippage and Market Volatility.</li>
+        <li>Multi-Asset Portfolio Risk Management.</li>
+      </ol>
+      <div class="csfx-note">Each article should combine expert review, references, original trading examples, and a clear risk disclaimer.</div>
+    </div>
+
+    <div class="csfx-card">
+      <h2>Off-Page Presence, Forums, Reviews &amp; Trust</h2>
+      <div class="csfx-grid-2">
+        <div class="csfx-box">
+          <h3>Verified Channels &amp; Footprints</h3>
+          <ul>
+            <li><strong>LinkedIn:</strong> ~1,317 followers; corporate positioning &amp; updates.</li>
+            <li><strong>YouTube (@CapitalStreet):</strong> ~1.01K subscribers; briefings &amp; tutorials.</li>
+            <li><strong>Instagram, Facebook &amp; X:</strong> Consolidated via Linktree.</li>
+          </ul>
+        </div>
+        <div class="csfx-box">
+          <h3>Off-Page Expansion Plan</h3>
+          <ul>
+            <li>Participate in verified trading forums, finance directories, and publisher roundups.</li>
+            <li>Audit review platforms to resolve conflicting third-party regulatory claims.</li>
+            <li>Repurpose YouTube breakdowns into Reels/Shorts on a fixed calendar.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="csfx-card">
+      <h2>Competitor Identification &amp; Benchmarking</h2>
+      <p>Primary brokerage peers: <strong>Pepperstone</strong>, <strong>Exness</strong>, and <strong>IC Markets</strong> (detailed comparison below covers Pepperstone and Exness).</p>
+      <div class="csfx-table-box">
+        <table>
+          <thead>
+            <tr><th>Factor</th><th>Capital Street FX</th><th>Pepperstone</th><th>Exness</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Platforms</td><td>AltX, FXYFi, ACT Trader</td><td>MT4, MT5, cTrader, TradingView</td><td>Proprietary trading technology</td></tr>
+            <tr><td>Education</td><td>Knowledge base &amp; tutorials</td><td>Learning &amp; research content</td><td>Videos, podcasts &amp; help centre</td></tr>
+            <tr><td>Media &amp; PR</td><td>Growth opportunity</td><td>Creator-led campaigns (18M+ impressions)</td><td>International media coverage</td></tr>
+            <tr><td>Positioning</td><td>Multi-asset platforms &amp; access</td><td>Execution &amp; trading tech</td><td>Tech &amp; trading experience</td></tr>
+            <tr><td>Regulatory Clarity</td><td>Multi-entity disclosures</td><td>Multiple regulated entities</td><td>Multiple regulated entities</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="csfx-note"><strong>Benchmarking Caveat:</strong> Exact traffic, rankings, backlink authority, and engagement claims across brokers require identical paid tool exports and internal GA4/GSC data.</div>
+    </div>
+
+    <div class="csfx-card">
+      <h2>Live SEO Metrics (September 2026 Public Estimates)</h2>
+      <div class="csfx-metrics">
+        <div class="csfx-metric"><strong>27</strong><span>Authority Score</span></div>
+        <div class="csfx-metric"><strong>~5.57K</strong><span>Monthly Visits (~40% dip)</span></div>
+        <div class="csfx-metric"><strong>~1.15K</strong><span>Organic Search Traffic</span></div>
+        <div class="csfx-metric"><strong>~930.38K</strong><span>Backlinks (2.16K Domains)</span></div>
+        <div class="csfx-metric"><strong>89.5% / 10.5%</strong><span>Desktop vs. Mobile</span></div>
+        <div class="csfx-metric"><strong>~248</strong><span>AI Referrals (ChatGPT)</span></div>
+      </div>
+      <p>Traffic mix highlights Google organic (~39.11%), Direct (~15.86%), and AI referrals (~248). External SEO tools cannot directly isolate bot or fabricated traffic without server logs and GA4.</p>
+    </div>
+
+    <div class="csfx-card">
+      <h2>Six-Month Execution Strategy &amp; Monthly KPIs</h2>
+      <div class="csfx-table-box">
+        <table>
+          <thead>
+            <tr><th>Month</th><th>Core Activities</th><th>Primary Objective</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Month 1</td><td>Screaming Frog crawl, GSC/GA4 baseline, fix technical SEO errors</td><td>Strong SEO foundation</td></tr>
+            <tr><td>Month 2</td><td>Publish 8–10 advanced articles, optimize platform &amp; pair pages</td><td>Content &amp; cluster growth</td></tr>
+            <tr><td>Month 3</td><td>Authority backlinks, guest posts, finance PR &amp; citation cleanup</td><td>Domain &amp; brand visibility</td></tr>
+            <tr><td>Month 4</td><td>YouTube breakdowns, Reels/Shorts, LinkedIn campaigns</td><td>Audience engagement</td></tr>
+            <tr><td>Month 5</td><td>AI content workflows, FAQ/Schema &amp; AI Overview optimization</td><td>Marketing efficiency</td></tr>
+            <tr><td>Month 6</td><td>Cohort review, content refreshes &amp; landing-page CRO</td><td>Qualified lead conversion</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>KPIs Tracked Monthly</h3>
+      <p>Organic traffic growth, ranking keywords, referring domains, indexed pages, social engagement rate, video views/watch time, and qualified leads/conversions.</p>
+    </div>
+
+    <div class="csfx-card" id="csfx-pdf-section">
+      <h2>AI Search, Automation, Visuals &amp; Work Samples</h2>
+      <ul>
+        <li><strong>Workflow:</strong> Keyword research → AI content brief → Human review → SEO optimization → Publishing → Performance tracking.</li>
+        <li><strong>Tool Stack:</strong> Ahrefs, ChatGPT, Screaming Frog, Semrush, Looker Studio, Zapier, Metricool.</li>
+        <li><strong>AI Space Competitors:</strong> Google (AI Overviews &amp; Gemini), OpenAI (ChatGPT), Microsoft (Copilot), Perplexity, Adobe (Firefly).</li>
+        <li><strong>Visual &amp; Video Guardrails:</strong> Brand-consistent colors, accurate charts, zero misleading profit claims, subtitles, voiceovers, fast images, and human QA.</li>
+      </ul>
+
+      <h3>Video Sample Preview</h3>
+      <div class="csfx-video-wrap">
+        <iframe src="https://drive.google.com/file/d/1sQj7bVlIsnDVleoatQ6vX9EZdCBGKYmZ/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Video Sample Preview"></iframe>
+      </div>
+      <div class="csfx-note">
+        <strong>Video Playback Fallback:</strong> If the video does not play inside your browser, app, or mobile viewer, open the <a class="csfx-link" href="https://drive.google.com/file/d/1sQj7bVlIsnDVleoatQ6vX9EZdCBGKYmZ/view?usp=drivesdk" target="_blank" rel="noopener">Google Drive Video Link</a> directly (make sure sharing is set to <em>Anyone with the link → Viewer</em>).
+      </div>
+
+      <h3>Assignment PDF &amp; Embedded Links</h3>
+      <ul>
+        <li><strong>Infographic Concept:</strong> Five Advanced Steps of Forex Market Analysis (Market Structure, Liquidity Analysis, Price Action Confirmation, Risk Management, Trade Performance Review).</li>
+        <li><strong>Video Sample (Direct Link):</strong> <a class="csfx-link" href="https://drive.google.com/file/d/1sQj7bVlIsnDVleoatQ6vX9EZdCBGKYmZ/view?usp=drivesdk" target="_blank" rel="noopener">Advanced Market Structure &amp; Liquidity Analysis (Google Drive)</a> — Canva, CapCut, ElevenLabs, Runway.</li>
+        <li><strong>Assignment PDF:</strong> <a class="csfx-link" href="./assignment.pdf" target="_blank" rel="noopener">Download / View Full Assignment PDF</a> <em>(upload your PDF as <code>assignment.pdf</code> in this same repository)</em>.</li>
+        <li><strong>SEO Blog Post Portfolio:</strong> <a class="csfx-link" href="https://abhaysc9580-star.github.io/portfolio-website-/" target="_blank" rel="noopener">abhaysc9580-star.github.io/portfolio-website-/</a></li>
+        <li><strong>Published Article Sample:</strong> <a class="csfx-link" href="https://learningplatformhub.blogspot.com/2026/11/custom-services-modern-business.html" target="_blank" rel="noopener">Why Custom Services Are Important for Modern Business</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="csfx-footer">
+    <p><strong>Thank you for taking the time to review my work!</strong></p>
+    <p>Abhay Singh Chauhan • Lucknow, India • <a href="mailto:chauhands2004@gmail.com">chauhands2004@gmail.com</a></p>
+    <p><a href="https://abhaysc9580-star.github.io/portfolio-website-/" target="_blank" rel="noopener">Visit Live SEO Portfolio</a></p>
+  </div>
+</div>
 </body>
 </html>
